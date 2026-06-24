@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <title>PROTEIN LEGENDS: THE BIOCODE MISSION (Prototype)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Phaser 3 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Question Modal (DOM overlay for clear text UI) -->
+  <div id="question-modal" class="hidden">
+    <div class="modal-card">
+      <h2 id="q-title">Question</h2>
+      <p id="q-text"></p>
+      <div id="q-options"></div>
+      <div class="modal-footer">
+        <button id="q-close" class="ghost">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simple HUD / Lobby forms inserted by game -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
