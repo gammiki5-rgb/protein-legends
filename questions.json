@@ -1,0 +1,49 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "world": 2,
+      "category": "Structure",
+      "q": "Hemoglobin เป็นโครงสร้างระดับใด?",
+      "options": ["Primary", "Secondary", "Tertiary", "Quaternary"],
+      "answer": 3,
+      "xp": 500
+    },
+    {
+      "id": 2,
+      "world": 1,
+      "category": "Amino",
+      "q": "กรดอะมิโนที่ไม่ชาร์จมีลักษณะอย่างไร?",
+      "options": ["Polar", "Nonpolar", "Acidic", "Basic"],
+      "answer": 1,
+      "xp": 300
+    },
+    {
+      "id": 3,
+      "world": 3,
+      "category": "Function",
+      "q": "เอนไซม์มักทำหน้าที่อะไร?",
+      "options": ["Transport", "Catalysis", "Structure", "Storage"],
+      "answer": 1,
+      "xp": 400
+    },
+    {
+      "id": 4,
+      "world": 4,
+      "category": "Disease",
+      "q": "Sickle Cell Disease เกิดจากการกลายพันธุ์ของโปรตีนใด?",
+      "options": ["Insulin", "Hemoglobin", "Collagen", "Dystrophin"],
+      "answer": 1,
+      "xp": 600
+    },
+    {
+      "id": 5,
+      "world": 5,
+      "category": "Biotech",
+      "q": "เทคโนโลยี mRNA สามารถใช้เพื่อผลิตอะไรได้โดยตรง?",
+      "options": ["DNA", "Protein", "mRNA vaccine", "Lipid"],
+      "answer": 2,
+      "xp": 800
+    }
+  ]
+}

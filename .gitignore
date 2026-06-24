@@ -1,0 +1,5 @@
+# Node / editor files to ignore
+node_modules/
+.vscode/
+.DS_Store
+dist/
